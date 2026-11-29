@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "openai",
+    "handle": "OpenAI",
+    "name": "OpenAI",
+    "category": "official",
+    "description": {
+      "ar": "تحديثات ChatGPT والنماذج الجديدة",
+      "en": "ChatGPT updates and new models"
+    },
+    "url": "https://x.com/OpenAI",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_400x400.jpg",
+      "sourceUrl": "https://x.com/OpenAI",
+      "checkedAt": "2026-11-29T10:38:11.714Z"
+    }
+  },
+  {
+    "id": "anthropicai",
+    "handle": "AnthropicAI",
+    "name": "Anthropic",
+    "category": "official",
+    "description": {
+      "ar": "إصدارات Claude والأبحاث والوكلاء",
+      "en": "Claude releases, research, and agents"
+    },
+    "url": "https://x.com/AnthropicAI",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1798110641414443008/XP8gyBaY_400x400.jpg",
+      "sourceUrl": "https://x.com/AnthropicAI",
+      "checkedAt": "2026-11-29T10:38:11.775Z"
+    }
+  },
+  {
+    "id": "googledeepmind",
+    "handle": "GoogleDeepMind",
+    "name": "Google DeepMind",
+    "category": "official",
+    "description": {
+      "ar": "نماذج Gemini والأبحاث المتقدمة",
+      "en": "Gemini models and advanced research"
+    },
+    "url": "https://x.com/GoogleDeepMind",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1695024885070737408/-M-HSH5P_400x400.jpg",
+      "sourceUrl": "https://x.com/GoogleDeepMind",
+      "checkedAt": "2026-11-29T10:38:11.777Z"
+    }
+  },
+  {
+    "id": "googleai",
+    "handle": "GoogleAI",
+    "name": "Google AI",
+    "category": "official",
+    "description": {
+      "ar": "منتجات Google الذكية",
+      "en": "Google's AI products"
+    },
+    "url": "https://x.com/GoogleAI",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_400x400.jpg",
+      "sourceUrl": "https://x.com/GoogleAI",
+      "checkedAt": "2026-11-29T10:38:11.778Z"
+    }
+  },
+  {
+    "id": "xai",
+    "handle": "xai",
+    "name": "xAI",
+    "category": "official",
+    "description": {
+      "ar": "تطورات Grok والنماذج",
+      "en": "Grok developments and models"
+    },
+    "url": "https://x.com/xai",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "unverified",
+      "url": null,
+      "sourceUrl": "https://x.com/xai",
+      "checkedAt": "2026-11-29T10:38:13.251Z"
+    }
+  },
+  {
+    "id": "aiatmeta",
+    "handle": "AIatMeta",
+    "name": "AI at Meta",
+    "category": "official",
+    "description": {
+      "ar": "نماذج Meta وأبحاث الذكاء الاصطناعي",
+      "en": "Meta models and AI research"
+    },
+    "url": "https://x.com/AIatMeta",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2102933421458665472/o_KTIjw3_400x400.png",
+      "sourceUrl": "https://x.com/AIatMeta",
+      "checkedAt": "2026-11-29T10:38:13.552Z"
+    }
+  },
+  {
+    "id": "mistralai",
+    "handle": "MistralAI",
+    "name": "Mistral AI",
+    "category": "official",
+    "description": {
+      "ar": "النماذج الأوروبية",
+      "en": "European AI models"
+    },
+    "url": "https://x.com/MistralAI",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1996905418065375232/mzwynOLB_400x400.jpg",
+      "sourceUrl": "https://x.com/MistralAI",
+      "checkedAt": "2026-11-29T10:38:14.554Z"
+    }
+  },
+  {
+    "id": "deepseek_ai",
+    "handle": "deepseek_ai",
+    "name": "DeepSeek",
+    "category": "official",
+    "description": {
+      "ar": "إصدارات DeepSeek",
+      "en": "DeepSeek releases"
+    },
+    "url": "https://x.com/deepseek_ai",
+    "sourcePage": 3,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1717417613775757312/Uk1zNOj4_400x400.jpg",
+      "sourceUrl": "https://x.com/deepseek_ai",
+      "checkedAt": "2026-11-29T10:38:15.545Z"
+    }
+  },
+  {
+    "id": "alibaba_qwen",
+    "handle": "Alibaba_Qwen",
+    "name": "Qwen",
+    "category": "official",
+    "description": {
+      "ar": "نماذج Qwen",
+      "en": "Qwen models"
+    },
+    "url": "https://x.com/Alibaba_Qwen",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2064231947149377536/Ab70PxT5_400x400.jpg",
+      "sourceUrl": "https://x.com/Alibaba_Qwen",
+      "checkedAt": "2026-11-29T10:38:16.281Z"
+    }
+  },
+  {
+    "id": "huggingface",
+    "handle": "huggingface",
+    "name": "Hugging Face",
+    "category": "official",
+    "description": {
+      "ar": "النماذج مفتوحة المصدر",
+      "en": "Open-source models"
+    },
+    "url": "https://x.com/huggingface",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1991559933473497089/mbrRS49P_400x400.jpg",
+      "sourceUrl": "https://x.com/huggingface",
+      "checkedAt": "2026-11-29T10:38:16.688Z"
+    }
+  },
+  {
+    "id": "perplexity_ai",
+    "handle": "perplexity_ai",
+    "name": "Perplexity",
+    "category": "official",
+    "description": {
+      "ar": "البحث بالذكاء الاصطناعي",
+      "en": "AI-powered search"
+    },
+    "url": "https://x.com/perplexity_ai",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_400x400.jpg",
+      "sourceUrl": "https://x.com/perplexity_ai",
+      "checkedAt": "2026-11-29T10:38:17.165Z"
+    }
+  },
+  {
+    "id": "microsoftai",
+    "handle": "MicrosoftAI",
+    "name": "Microsoft AI",
+    "category": "official",
+    "description": {
+      "ar": "منتجات Microsoft الذكية",
+      "en": "Microsoft's AI products"
+    },
+    "url": "https://x.com/MicrosoftAI",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2112590524376825856/xbY9DiiU_400x400.jpg",
+      "sourceUrl": "https://x.com/MicrosoftAI",
+      "checkedAt": "2026-11-29T10:38:17.342Z"
+    }
+  },
+  {
+    "id": "nvidiaai",
+    "handle": "NVIDIAAI",
+    "name": "NVIDIA AI",
+    "category": "official",
+    "description": {
+      "ar": "المعالجات وتقنيات الذكاء الاصطناعي",
+      "en": "Processors and AI technologies"
+    },
+    "url": "https://x.com/NVIDIAAI",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2055340743552831488/me-KUIug_400x400.png",
+      "sourceUrl": "https://x.com/NVIDIAAI",
+      "checkedAt": "2026-11-29T10:38:18.027Z"
+    }
+  },
+  {
+    "id": "ollama",
+    "handle": "ollama",
+    "name": "Ollama",
+    "category": "official",
+    "description": {
+      "ar": "تشغيل النماذج محلياً",
+      "en": "Running models locally"
+    },
+    "url": "https://x.com/ollama",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2045273960666071040/rCjCIwiC_400x400.jpg",
+      "sourceUrl": "https://x.com/ollama",
+      "checkedAt": "2026-11-29T10:38:18.263Z"
+    }
+  },
+  {
+    "id": "cohere",
+    "handle": "cohere",
+    "name": "Cohere",
+    "category": "official",
+    "description": {
+      "ar": "النماذج وحلول المؤسسات",
+      "en": "Models and enterprise solutions"
+    },
+    "url": "https://x.com/cohere",
+    "sourcePage": 4,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1650250832909152260/760DZ0cv_400x400.png",
+      "sourceUrl": "https://x.com/cohere",
+      "checkedAt": "2026-11-29T10:38:18.904Z"
+    }
+  },
+  {
+    "id": "sama",
+    "handle": "sama",
+    "name": "Sam Altman",
+    "category": "leaders",
+    "description": {
+      "ar": "Sam Altman — توجهات OpenAI المستقبلية",
+      "en": "Sam Altman — OpenAI's future direction"
+    },
+    "url": "https://x.com/sama",
+    "sourcePage": 5,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2046764873200394240/r7BxVezs_400x400.jpg",
+      "sourceUrl": "https://x.com/sama",
+      "checkedAt": "2026-11-29T10:38:19.022Z"
+    }
+  },
+  {
+    "id": "gdb",
+    "handle": "gdb",
+    "name": "Greg Brockman",
+    "category": "leaders",
+    "description": {
+      "ar": "Greg Brockman — تطوير منتجات OpenAI",
+      "en": "Greg Brockman — OpenAI product development"
+    },
+    "url": "https://x.com/gdb",
+    "sourcePage": 5,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1347621377503711233/bHg3ipfD_400x400.jpg",
+      "sourceUrl": "https://x.com/gdb",
+      "checkedAt": "2026-11-29T10:38:19.476Z"
+    }
+  },
+  {
+    "id": "darioamodei",
+    "handle": "DarioAmodei",
+    "name": "Dario Amodei",
+    "category": "leaders",
+    "description": {
+      "ar": "Dario Amodei — مستقبل Claude",
+      "en": "Dario Amodei — the future of Claude"
+    },
+    "url": "https://x.com/DarioAmodei",
+    "sourcePage": 5,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2015835742577012736/uOwdzrEz_400x400.jpg",
+      "sourceUrl": "https://x.com/DarioAmodei",
+      "checkedAt": "2026-11-29T10:38:19.480Z"
+    }
+  },
+  {
+    "id": "demishassabis",
+    "handle": "demishassabis",
+    "name": "Demis Hassabis",
+    "category": "leaders",
+    "description": {
+      "ar": "Demis Hassabis — مستقبل Gemini",
+      "en": "Demis Hassabis — the future of Gemini"
+    },
+    "url": "https://x.com/demishassabis",
+    "sourcePage": 5,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1990472620614053888/xrAu0wQL_400x400.jpg",
+      "sourceUrl": "https://x.com/demishassabis",
+      "checkedAt": "2026-11-29T10:38:20.134Z"
+    }
+  },
+  {
+    "id": "elonmusk",
+    "handle": "elonmusk",
+    "name": "Elon Musk",
+    "category": "leaders",
+    "description": {
+      "ar": "Elon Musk — تطورات xAI",
+      "en": "Elon Musk — xAI developments"
+    },
+    "url": "https://x.com/elonmusk",
+    "sourcePage": 5,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_400x400.jpg",
+      "sourceUrl": "https://x.com/elonmusk",
+      "checkedAt": "2026-11-29T10:38:21.253Z"
+    }
+  },
+  {
+    "id": "sundarpichai",
+    "handle": "sundarpichai",
+    "name": "Sundar Pichai",
+    "category": "leaders",
+    "description": {
+      "ar": "Sundar Pichai — استراتيجية Google",
+      "en": "Sundar Pichai — Google's strategy"
+    },
+    "url": "https://x.com/sundarpichai",
+    "sourcePage": 6,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_400x400.jpg",
+      "sourceUrl": "https://x.com/sundarpichai",
+      "checkedAt": "2026-11-29T10:38:21.948Z"
+    }
+  },
+  {
+    "id": "satyanadella",
+    "handle": "satyanadella",
+    "name": "Satya Nadella",
+    "category": "leaders",
+    "description": {
+      "ar": "Satya Nadella — استراتيجية Microsoft",
+      "en": "Satya Nadella — Microsoft's strategy"
+    },
+    "url": "https://x.com/satyanadella",
+    "sourcePage": 6,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1221837516816306177/_Ld4un5A_400x400.jpg",
+      "sourceUrl": "https://x.com/satyanadella",
+      "checkedAt": "2026-11-29T10:38:21.952Z"
+    }
+  },
+  {
+    "id": "arthurmensch",
+    "handle": "arthurmensch",
+    "name": "Arthur Mensch",
+    "category": "leaders",
+    "description": {
+      "ar": "Arthur Mensch — تطورات Mistral",
+      "en": "Arthur Mensch — Mistral developments"
+    },
+    "url": "https://x.com/arthurmensch",
+    "sourcePage": 6,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1887904839931248640/2_rjHToC_400x400.jpg",
+      "sourceUrl": "https://x.com/arthurmensch",
+      "checkedAt": "2026-11-29T10:38:22.463Z"
+    }
+  },
+  {
+    "id": "aravsrinivas",
+    "handle": "AravSrinivas",
+    "name": "Aravind Srinivas",
+    "category": "leaders",
+    "description": {
+      "ar": "Aravind Srinivas — مستقبل البحث الذكي",
+      "en": "Aravind Srinivas — the future of intelligent search"
+    },
+    "url": "https://x.com/AravSrinivas",
+    "sourcePage": 6,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__400x400.jpg",
+      "sourceUrl": "https://x.com/AravSrinivas",
+      "checkedAt": "2026-11-29T10:38:23.042Z"
+    }
+  },
+  {
+    "id": "andrewyng",
+    "handle": "AndrewYNg",
+    "name": "Andrew Ng",
+    "category": "leaders",
+    "description": {
+      "ar": "Andrew Ng — تطبيقات الذكاء الاصطناعي",
+      "en": "Andrew Ng — AI applications"
+    },
+    "url": "https://x.com/AndrewYNg",
+    "sourcePage": 6,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/733174243714682880/oyG30NEH_400x400.jpg",
+      "sourceUrl": "https://x.com/AndrewYNg",
+      "checkedAt": "2026-11-29T10:38:23.076Z"
+    }
+  },
+  {
+    "id": "testingcatalog",
+    "handle": "testingcatalog",
+    "name": "TestingCatalog",
+    "category": "news",
+    "description": {
+      "ar": "اكتشاف الميزات التجريبية قبل إطلاقها",
+      "en": "Discovering experimental features before launch"
+    },
+    "url": "https://x.com/testingcatalog",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1899962463115751424/i-6MBWau_400x400.jpg",
+      "sourceUrl": "https://x.com/testingcatalog",
+      "checkedAt": "2026-11-29T10:38:24.067Z"
+    }
+  },
+  {
+    "id": "legit_api",
+    "handle": "legit_api",
+    "name": "legit",
+    "category": "news",
+    "description": {
+      "ar": "تسريبات واكتشافات النماذج",
+      "en": "Model leaks and discoveries"
+    },
+    "url": "https://x.com/legit_api",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2081365200477835264/wAYqxNtj_400x400.jpg",
+      "sourceUrl": "https://x.com/legit_api",
+      "checkedAt": "2026-11-29T10:38:24.281Z"
+    }
+  },
+  {
+    "id": "aiatbreakfast",
+    "handle": "AIatBreakfast",
+    "name": "AI Breakfast",
+    "category": "news",
+    "description": {
+      "ar": "أخبار وتسريبات الذكاء الاصطناعي",
+      "en": "AI news and leaks"
+    },
+    "url": "https://x.com/AIatBreakfast",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "unverified",
+      "url": null,
+      "sourceUrl": "https://x.com/AIatBreakfast",
+      "checkedAt": "2026-11-29T10:38:24.673Z"
+    }
+  },
+  {
+    "id": "rowancheung",
+    "handle": "rowancheung",
+    "name": "Rowan Cheung",
+    "category": "news",
+    "description": {
+      "ar": "ملخصات الأخبار اليومية",
+      "en": "Daily news summaries"
+    },
+    "url": "https://x.com/rowancheung",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2074937954930163712/OhHIBRV7_400x400.jpg",
+      "sourceUrl": "https://x.com/rowancheung",
+      "checkedAt": "2026-11-29T10:38:25.033Z"
+    }
+  },
+  {
+    "id": "matthew_berman",
+    "handle": "matthew_berman",
+    "name": "Matthew Berman",
+    "category": "news",
+    "description": {
+      "ar": "أخبار وتجارب النماذج",
+      "en": "News and hands-on model testing"
+    },
+    "url": "https://x.com/matthew_berman",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1910132584031334400/aieC3ZKj_400x400.jpg",
+      "sourceUrl": "https://x.com/matthew_berman",
+      "checkedAt": "2026-11-29T10:38:25.340Z"
+    }
+  },
+  {
+    "id": "mreflow",
+    "handle": "mreflow",
+    "name": "Matt Wolfe",
+    "category": "news",
+    "description": {
+      "ar": "Matt Wolfe — الأخبار والأدوات",
+      "en": "Matt Wolfe — news and tools"
+    },
+    "url": "https://x.com/mreflow",
+    "sourcePage": 7,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1589388263193657345/kkyYyBue_400x400.jpg",
+      "sourceUrl": "https://x.com/mreflow",
+      "checkedAt": "2026-11-29T10:38:25.495Z"
+    }
+  },
+  {
+    "id": "koltregaskes",
+    "handle": "koltregaskes",
+    "name": "Kol Tregaskes",
+    "category": "news",
+    "description": {
+      "ar": "المستجدات التقنية",
+      "en": "Technology updates"
+    },
+    "url": "https://x.com/koltregaskes",
+    "sourcePage": 8,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1921914012528185344/qNDcQSKd_400x400.jpg",
+      "sourceUrl": "https://x.com/koltregaskes",
+      "checkedAt": "2026-11-29T10:38:25.906Z"
+    }
+  },
+  {
+    "id": "bentossell",
+    "handle": "bentossell",
+    "name": "Ben Tossell",
+    "category": "news",
+    "description": {
+      "ar": "المنتجات والأدوات الجديدة",
+      "en": "New products and tools"
+    },
+    "url": "https://x.com/bentossell",
+    "sourcePage": 8,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1878086921726943233/vOx1kjeP_400x400.jpg",
+      "sourceUrl": "https://x.com/bentossell",
+      "checkedAt": "2026-11-29T10:38:26.249Z"
+    }
+  },
+  {
+    "id": "therundownai",
+    "handle": "TheRundownAI",
+    "name": "The Rundown AI",
+    "category": "news",
+    "description": {
+      "ar": "ملخصات وأخبار يومية",
+      "en": "Daily summaries and news"
+    },
+    "url": "https://x.com/TheRundownAI",
+    "sourcePage": 8,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1672707817197965312/zsxkJv_T_400x400.jpg",
+      "sourceUrl": "https://x.com/TheRundownAI",
+      "checkedAt": "2026-11-29T10:38:26.800Z"
+    }
+  },
+  {
+    "id": "theverge",
+    "handle": "TheVerge",
+    "name": "The Verge",
+    "category": "news",
+    "description": {
+      "ar": "الصحافة التقنية",
+      "en": "Technology journalism"
+    },
+    "url": "https://x.com/TheVerge",
+    "sourcePage": 8,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/3634966623/909200cda7b311086db65eebac998113_400x400.jpeg",
+      "sourceUrl": "https://x.com/TheVerge",
+      "checkedAt": "2026-11-29T10:38:27.191Z"
+    }
+  },
+  {
+    "id": "techcrunch",
+    "handle": "TechCrunch",
+    "name": "TechCrunch",
+    "category": "news",
+    "description": {
+      "ar": "الشركات والمنتجات الناشئة",
+      "en": "Startups and emerging products"
+    },
+    "url": "https://x.com/TechCrunch",
+    "sourcePage": 8,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1096066608034918401/m8wnTWsX_400x400.png",
+      "sourceUrl": "https://x.com/TechCrunch",
+      "checkedAt": "2026-11-29T10:38:27.787Z"
+    }
+  },
+  {
+    "id": "karpathy",
+    "handle": "karpathy",
+    "name": "Andrej Karpathy",
+    "category": "research",
+    "description": {
+      "ar": "فهم النماذج ومستقبل البرمجة",
+      "en": "Understanding models and the future of programming"
+    },
+    "url": "https://x.com/karpathy",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1296667294148382721/9Pr6XrPB_400x400.jpg",
+      "sourceUrl": "https://x.com/karpathy",
+      "checkedAt": "2026-11-29T10:38:27.882Z"
+    }
+  },
+  {
+    "id": "emollick",
+    "handle": "emollick",
+    "name": "Ethan Mollick",
+    "category": "research",
+    "description": {
+      "ar": "تجارب واقعية وتحليلات",
+      "en": "Real-world experiments and analysis"
+    },
+    "url": "https://x.com/emollick",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1601382188712398850/3AAOlqrX_400x400.jpg",
+      "sourceUrl": "https://x.com/emollick",
+      "checkedAt": "2026-11-29T10:38:28.372Z"
+    }
+  },
+  {
+    "id": "simonw",
+    "handle": "simonw",
+    "name": "Simon Willison",
+    "category": "research",
+    "description": {
+      "ar": "اختبار النماذج والأدوات",
+      "en": "Testing models and tools"
+    },
+    "url": "https://x.com/simonw",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/378800000261649705/be9cc55e64014e6d7663c50d7cb9fc75_400x400.jpeg",
+      "sourceUrl": "https://x.com/simonw",
+      "checkedAt": "2026-11-29T10:38:28.844Z"
+    }
+  },
+  {
+    "id": "ylecun",
+    "handle": "ylecun",
+    "name": "Yann LeCun",
+    "category": "research",
+    "description": {
+      "ar": "آراء علمية ونقد النماذج",
+      "en": "Scientific perspectives and model criticism"
+    },
+    "url": "https://x.com/ylecun",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1483577865056702469/rWA-3_T7_400x400.jpg",
+      "sourceUrl": "https://x.com/ylecun",
+      "checkedAt": "2026-11-29T10:38:29.778Z"
+    }
+  },
+  {
+    "id": "garymarcus",
+    "handle": "GaryMarcus",
+    "name": "Gary Marcus",
+    "category": "research",
+    "description": {
+      "ar": "نقد وقيود الذكاء الاصطناعي",
+      "en": "Criticism and limitations of AI"
+    },
+    "url": "https://x.com/GaryMarcus",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2122703474278449152/MofYqUcu_400x400.jpg",
+      "sourceUrl": "https://x.com/GaryMarcus",
+      "checkedAt": "2026-11-29T10:38:29.941Z"
+    }
+  },
+  {
+    "id": "fchollet",
+    "handle": "fchollet",
+    "name": "François Chollet",
+    "category": "research",
+    "description": {
+      "ar": "قياس الذكاء وقدرات النماذج",
+      "en": "Measuring intelligence and model capabilities"
+    },
+    "url": "https://x.com/fchollet",
+    "sourcePage": 9,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2006806326140350470/Kd5oZv-f_400x400.jpg",
+      "sourceUrl": "https://x.com/fchollet",
+      "checkedAt": "2026-11-29T10:38:30.004Z"
+    }
+  },
+  {
+    "id": "rasbt",
+    "handle": "rasbt",
+    "name": "Sebastian Raschka",
+    "category": "research",
+    "description": {
+      "ar": "شرح الأبحاث وبنية النماذج",
+      "en": "Explaining research and model architectures"
+    },
+    "url": "https://x.com/rasbt",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1661187442043486209/a3E4t1eV_400x400.jpg",
+      "sourceUrl": "https://x.com/rasbt",
+      "checkedAt": "2026-11-29T10:38:30.830Z"
+    }
+  },
+  {
+    "id": "_akhaliq",
+    "handle": "_akhaliq",
+    "name": "AK",
+    "category": "research",
+    "description": {
+      "ar": "أحدث الأوراق البحثية",
+      "en": "The latest research papers"
+    },
+    "url": "https://x.com/_akhaliq",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1451191636810092553/kpM5Fe12_400x400.jpg",
+      "sourceUrl": "https://x.com/_akhaliq",
+      "checkedAt": "2026-11-29T10:38:31.977Z"
+    }
+  },
+  {
+    "id": "jackclarksf",
+    "handle": "jackclarkSF",
+    "name": "Jack Clark",
+    "category": "research",
+    "description": {
+      "ar": "التحليل العلمي والاستراتيجي",
+      "en": "Scientific and strategic analysis"
+    },
+    "url": "https://x.com/jackclarkSF",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/726446881547517952/ULhSTKxN_400x400.jpg",
+      "sourceUrl": "https://x.com/jackclarkSF",
+      "checkedAt": "2026-11-29T10:38:32.011Z"
+    }
+  },
+  {
+    "id": "natolambert",
+    "handle": "natolambert",
+    "name": "Nathan Lambert",
+    "category": "research",
+    "description": {
+      "ar": "أبحاث وتدريب النماذج",
+      "en": "Model research and training"
+    },
+    "url": "https://x.com/natolambert",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2051823244832083968/Nr0pT8-V_400x400.jpg",
+      "sourceUrl": "https://x.com/natolambert",
+      "checkedAt": "2026-11-29T10:38:32.065Z"
+    }
+  },
+  {
+    "id": "swyx",
+    "handle": "swyx",
+    "name": "swyx",
+    "category": "research",
+    "description": {
+      "ar": "هندسة الذكاء الاصطناعي",
+      "en": "AI engineering"
+    },
+    "url": "https://x.com/swyx",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_400x400.jpg",
+      "sourceUrl": "https://x.com/swyx",
+      "checkedAt": "2026-11-29T10:38:33.388Z"
+    }
+  },
+  {
+    "id": "chipro",
+    "handle": "chipro",
+    "name": "chipro",
+    "category": "research",
+    "description": {
+      "ar": "تقييم النماذج وكفاءتها",
+      "en": "Model evaluation and efficiency"
+    },
+    "url": "https://x.com/chipro",
+    "sourcePage": 10,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1953498653685161984/gMssInYX_400x400.jpg",
+      "sourceUrl": "https://x.com/chipro",
+      "checkedAt": "2026-11-29T10:38:33.550Z"
+    }
+  },
+  {
+    "id": "openaidevs",
+    "handle": "OpenAIDevs",
+    "name": "OpenAI Developers",
+    "category": "coding",
+    "description": {
+      "ar": "أدوات OpenAI للمطورين",
+      "en": "OpenAI tools for developers"
+    },
+    "url": "https://x.com/OpenAIDevs",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2022002720971096064/l3Kyt4qt_400x400.jpg",
+      "sourceUrl": "https://x.com/OpenAIDevs",
+      "checkedAt": "2026-11-29T10:38:33.616Z"
+    }
+  },
+  {
+    "id": "cursor_ai",
+    "handle": "cursor_ai",
+    "name": "Cursor",
+    "category": "coding",
+    "description": {
+      "ar": "البرمجة بالذكاء الاصطناعي",
+      "en": "AI-assisted programming"
+    },
+    "url": "https://x.com/cursor_ai",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1970182748146180096/dhZeXi_X_400x400.jpg",
+      "sourceUrl": "https://x.com/cursor_ai",
+      "checkedAt": "2026-11-29T10:38:33.751Z"
+    }
+  },
+  {
+    "id": "bcherny",
+    "handle": "bcherny",
+    "name": "Boris Cherny",
+    "category": "coding",
+    "description": {
+      "ar": "Claude Code",
+      "en": "Claude Code"
+    },
+    "url": "https://x.com/bcherny",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1902044548936953856/J2jeik0t_400x400.jpg",
+      "sourceUrl": "https://x.com/bcherny",
+      "checkedAt": "2026-11-29T10:38:34.782Z"
+    }
+  },
+  {
+    "id": "alexalbert__",
+    "handle": "alexalbert__",
+    "name": "Alex Albert",
+    "category": "coding",
+    "description": {
+      "ar": "Claude وواجهات البرمجة",
+      "en": "Claude and APIs"
+    },
+    "url": "https://x.com/alexalbert__",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2121116984746377216/03T2yozR_400x400.jpg",
+      "sourceUrl": "https://x.com/alexalbert__",
+      "checkedAt": "2026-11-29T10:38:35.461Z"
+    }
+  },
+  {
+    "id": "officiallogank",
+    "handle": "OfficialLoganK",
+    "name": "Logan Kilpatrick",
+    "category": "coding",
+    "description": {
+      "ar": "Gemini وأدوات المطورين",
+      "en": "Gemini and developer tools"
+    },
+    "url": "https://x.com/OfficialLoganK",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1943787288955084800/QOl7OJMc_400x400.jpg",
+      "sourceUrl": "https://x.com/OfficialLoganK",
+      "checkedAt": "2026-11-29T10:38:35.461Z"
+    }
+  },
+  {
+    "id": "langchainai",
+    "handle": "LangChainAI",
+    "name": "LangChain",
+    "category": "coding",
+    "description": {
+      "ar": "بناء الوكلاء الذكيين",
+      "en": "Building AI agents"
+    },
+    "url": "https://x.com/LangChainAI",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "unverified",
+      "url": null,
+      "sourceUrl": "https://x.com/LangChainAI",
+      "checkedAt": "2026-11-29T10:38:35.674Z"
+    }
+  },
+  {
+    "id": "hwchase17",
+    "handle": "hwchase17",
+    "name": "Harrison Chase",
+    "category": "coding",
+    "description": {
+      "ar": "هندسة الوكلاء",
+      "en": "Agent engineering"
+    },
+    "url": "https://x.com/hwchase17",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1569345624935485442/R67C4wCQ_400x400.jpg",
+      "sourceUrl": "https://x.com/hwchase17",
+      "checkedAt": "2026-11-29T10:38:36.038Z"
+    }
+  },
+  {
+    "id": "jerryjliu0",
+    "handle": "jerryjliu0",
+    "name": "Jerry Liu",
+    "category": "coding",
+    "description": {
+      "ar": "استرجاع البيانات وتطبيقات RAG",
+      "en": "Data retrieval and RAG applications"
+    },
+    "url": "https://x.com/jerryjliu0",
+    "sourcePage": 11,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1283610285031460864/1Q4zYhtb_400x400.jpg",
+      "sourceUrl": "https://x.com/jerryjliu0",
+      "checkedAt": "2026-11-29T10:38:36.577Z"
+    }
+  },
+  {
+    "id": "addyosmani",
+    "handle": "addyosmani",
+    "name": "Addy Osmani",
+    "category": "coding",
+    "description": {
+      "ar": "البرمجة والوكلاء",
+      "en": "Programming and agents"
+    },
+    "url": "https://x.com/addyosmani",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2090232066021769216/IwGLjoSy_400x400.jpg",
+      "sourceUrl": "https://x.com/addyosmani",
+      "checkedAt": "2026-11-29T10:38:37.329Z"
+    }
+  },
+  {
+    "id": "mattpocockuk",
+    "handle": "mattpocockuk",
+    "name": "Matt Pocock",
+    "category": "coding",
+    "description": {
+      "ar": "تطوير البرمجيات بالذكاء الاصطناعي",
+      "en": "AI-assisted software development"
+    },
+    "url": "https://x.com/mattpocockuk",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1666460461884211204/SmBm505D_400x400.jpg",
+      "sourceUrl": "https://x.com/mattpocockuk",
+      "checkedAt": "2026-11-29T10:38:37.330Z"
+    }
+  },
+  {
+    "id": "_philschmid",
+    "handle": "_philschmid",
+    "name": "Philipp Schmid",
+    "category": "coding",
+    "description": {
+      "ar": "تطوير تطبيقات الذكاء الاصطناعي",
+      "en": "Developing AI applications"
+    },
+    "url": "https://x.com/_philschmid",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2066207048648323072/u-UPEKOH_400x400.jpg",
+      "sourceUrl": "https://x.com/_philschmid",
+      "checkedAt": "2026-11-29T10:38:37.331Z"
+    }
+  },
+  {
+    "id": "mervenoyann",
+    "handle": "mervenoyann",
+    "name": "Merve Noyan",
+    "category": "coding",
+    "description": {
+      "ar": "النماذج مفتوحة المصدر",
+      "en": "Open-source models"
+    },
+    "url": "https://x.com/mervenoyann",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2097392151068090368/BONVOT2t_400x400.jpg",
+      "sourceUrl": "https://x.com/mervenoyann",
+      "checkedAt": "2026-11-29T10:38:38.296Z"
+    }
+  },
+  {
+    "id": "n8n_io",
+    "handle": "n8n_io",
+    "name": "n8n",
+    "category": "coding",
+    "description": {
+      "ar": "الأتمتة والوكلاء",
+      "en": "Automation and agents"
+    },
+    "url": "https://x.com/n8n_io",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2112499582831652864/ecZ7Ro2O_400x400.jpg",
+      "sourceUrl": "https://x.com/n8n_io",
+      "checkedAt": "2026-11-29T10:38:38.473Z"
+    }
+  },
+  {
+    "id": "vercel",
+    "handle": "vercel",
+    "name": "Vercel",
+    "category": "coding",
+    "description": {
+      "ar": "تطوير التطبيقات الذكية",
+      "en": "Developing AI-powered applications"
+    },
+    "url": "https://x.com/vercel",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_400x400.png",
+      "sourceUrl": "https://x.com/vercel",
+      "checkedAt": "2026-11-29T10:38:39.075Z"
+    }
+  },
+  {
+    "id": "replit",
+    "handle": "Replit",
+    "name": "Replit",
+    "category": "coding",
+    "description": {
+      "ar": "بناء التطبيقات بالذكاء الاصطناعي",
+      "en": "Building applications with AI"
+    },
+    "url": "https://x.com/Replit",
+    "sourcePage": 12,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2117359211873226752/qh9X21Gw_400x400.jpg",
+      "sourceUrl": "https://x.com/Replit",
+      "checkedAt": "2026-11-29T10:38:39.194Z"
+    }
+  },
+  {
+    "id": "figma",
+    "handle": "figma",
+    "name": "Figma",
+    "category": "creative",
+    "description": {
+      "ar": "التصميم وتكاملات الذكاء الاصطناعي",
+      "en": "Design and AI integrations"
+    },
+    "url": "https://x.com/figma",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2068849889753333760/YE3KJq___400x400.jpg",
+      "sourceUrl": "https://x.com/figma",
+      "checkedAt": "2026-11-29T10:38:39.969Z"
+    }
+  },
+  {
+    "id": "adobe",
+    "handle": "Adobe",
+    "name": "Adobe",
+    "category": "creative",
+    "description": {
+      "ar": "التصميم الاحترافي",
+      "en": "Professional design"
+    },
+    "url": "https://x.com/Adobe",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1982812857570836480/PpMZQXvi_400x400.jpg",
+      "sourceUrl": "https://x.com/Adobe",
+      "checkedAt": "2026-11-29T10:38:40.481Z"
+    }
+  },
+  {
+    "id": "midjourney",
+    "handle": "midjourney",
+    "name": "Midjourney",
+    "category": "creative",
+    "description": {
+      "ar": "توليد الصور",
+      "en": "Image generation"
+    },
+    "url": "https://x.com/midjourney",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1826028197256822784/pfgqU218_400x400.jpg",
+      "sourceUrl": "https://x.com/midjourney",
+      "checkedAt": "2026-11-29T10:38:40.482Z"
+    }
+  },
+  {
+    "id": "runwayml",
+    "handle": "runwayml",
+    "name": "Runway",
+    "category": "creative",
+    "description": {
+      "ar": "توليد الفيديو",
+      "en": "Video generation"
+    },
+    "url": "https://x.com/runwayml",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1999115192232292353/zOq5-uwB_400x400.jpg",
+      "sourceUrl": "https://x.com/runwayml",
+      "checkedAt": "2026-11-29T10:38:41.220Z"
+    }
+  },
+  {
+    "id": "kling_ai",
+    "handle": "Kling_ai",
+    "name": "Kling AI",
+    "category": "creative",
+    "description": {
+      "ar": "الصور والفيديو",
+      "en": "Images and video"
+    },
+    "url": "https://x.com/Kling_ai",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1905183334021697536/8agjzVoq_400x400.jpg",
+      "sourceUrl": "https://x.com/Kling_ai",
+      "checkedAt": "2026-11-29T10:38:42.104Z"
+    }
+  },
+  {
+    "id": "lumalabsai",
+    "handle": "LumaLabsAI",
+    "name": "Luma AI",
+    "category": "creative",
+    "description": {
+      "ar": "الفيديو والتوليد البصري",
+      "en": "Video and visual generation"
+    },
+    "url": "https://x.com/LumaLabsAI",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1861041306258288640/V5yJEmjK_400x400.jpg",
+      "sourceUrl": "https://x.com/LumaLabsAI",
+      "checkedAt": "2026-11-29T10:38:42.251Z"
+    }
+  },
+  {
+    "id": "ideogram_ai",
+    "handle": "ideogram_ai",
+    "name": "Ideogram",
+    "category": "creative",
+    "description": {
+      "ar": "الصور والتصميم النصي",
+      "en": "Images and typographic design"
+    },
+    "url": "https://x.com/ideogram_ai",
+    "sourcePage": 13,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2062202352526831616/9CslGhhc_400x400.jpg",
+      "sourceUrl": "https://x.com/ideogram_ai",
+      "checkedAt": "2026-11-29T10:38:42.787Z"
+    }
+  },
+  {
+    "id": "bfl_ml",
+    "handle": "bfl_ml",
+    "name": "Black Forest Labs",
+    "category": "creative",
+    "description": {
+      "ar": "نماذج FLUX",
+      "en": "FLUX models"
+    },
+    "url": "https://x.com/bfl_ml",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1854211477575544838/oSLHeqLb_400x400.png",
+      "sourceUrl": "https://x.com/bfl_ml",
+      "checkedAt": "2026-11-29T10:38:42.840Z"
+    }
+  },
+  {
+    "id": "stabilityai",
+    "handle": "StabilityAI",
+    "name": "Stability AI",
+    "category": "creative",
+    "description": {
+      "ar": "النماذج البصرية",
+      "en": "Visual models"
+    },
+    "url": "https://x.com/StabilityAI",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2076698922530004993/kyQNkO9d_400x400.jpg",
+      "sourceUrl": "https://x.com/StabilityAI",
+      "checkedAt": "2026-11-29T10:38:43.651Z"
+    }
+  },
+  {
+    "id": "fofrai",
+    "handle": "fofrAI",
+    "name": "fofr",
+    "category": "creative",
+    "description": {
+      "ar": "التجارب الإبداعية",
+      "en": "Creative experiments"
+    },
+    "url": "https://x.com/fofrAI",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1732174612178350080/X1uR3MvQ_400x400.jpg",
+      "sourceUrl": "https://x.com/fofrAI",
+      "checkedAt": "2026-11-29T10:38:43.999Z"
+    }
+  },
+  {
+    "id": "elevenlabs",
+    "handle": "ElevenLabs",
+    "name": "ElevenLabs",
+    "category": "creative",
+    "description": {
+      "ar": "توليد الصوت",
+      "en": "Audio generation"
+    },
+    "url": "https://x.com/ElevenLabs",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/2110017247381274625/UlZuSZjC_400x400.png",
+      "sourceUrl": "https://x.com/ElevenLabs",
+      "checkedAt": "2026-11-29T10:38:44.342Z"
+    }
+  },
+  {
+    "id": "suno",
+    "handle": "suno",
+    "name": "Suno",
+    "category": "creative",
+    "description": {
+      "ar": "توليد الموسيقى",
+      "en": "Music generation"
+    },
+    "url": "https://x.com/suno",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1917978610683514880/JbHhI1yH_400x400.jpg",
+      "sourceUrl": "https://x.com/suno",
+      "checkedAt": "2026-11-29T10:38:44.375Z"
+    }
+  },
+  {
+    "id": "canva",
+    "handle": "canva",
+    "name": "Canva",
+    "category": "creative",
+    "description": {
+      "ar": "أدوات التصميم الذكية",
+      "en": "AI-powered design tools"
+    },
+    "url": "https://x.com/canva",
+    "sourcePage": 14,
+    "avatar": {
+      "status": "verified",
+      "url": "https://pbs.twimg.com/profile_images/1542647040756568064/YbE5Hs-5_400x400.jpg",
+      "sourceUrl": "https://x.com/canva",
+      "checkedAt": "2026-11-29T10:38:44.844Z"
+    }
+  }
+]

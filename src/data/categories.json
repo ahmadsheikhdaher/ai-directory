@@ -1,0 +1,74 @@
+[
+  {
+    "id": "official",
+    "label": {
+      "ar": "الشركات والمختبرات الرسمية",
+      "en": "Official sources"
+    },
+    "summary": {
+      "ar": "مصادر الإعلانات والإصدارات من الشركات والمختبرات.",
+      "en": "Announcements and releases from companies and research labs."
+    },
+    "count": 15
+  },
+  {
+    "id": "leaders",
+    "label": {
+      "ar": "المؤسسون وصناع القرار",
+      "en": "Leaders & founders"
+    },
+    "summary": {
+      "ar": "الأشخاص الذين يرسمون مستقبل الذكاء الاصطناعي.",
+      "en": "The people shaping the future of AI."
+    },
+    "count": 10
+  },
+  {
+    "id": "news",
+    "label": {
+      "ar": "الأخبار العاجلة والتسريبات",
+      "en": "Breaking news & leaks"
+    },
+    "summary": {
+      "ar": "تابع الأخبار واكتشافات المنتجات أولاً بأول.",
+      "en": "Keep up with news and product discoveries."
+    },
+    "count": 11
+  },
+  {
+    "id": "research",
+    "label": {
+      "ar": "الخبراء والباحثون والآراء",
+      "en": "Research & opinions"
+    },
+    "summary": {
+      "ar": "أبحاث وتحليلات ووجهات نظر تستحق القراءة.",
+      "en": "Research, analysis, and perspectives worth reading."
+    },
+    "count": 12
+  },
+  {
+    "id": "coding",
+    "label": {
+      "ar": "البرمجة والوكلاء الذكيون",
+      "en": "Agents, coding & MCP"
+    },
+    "summary": {
+      "ar": "أدوات وممارسات لبناء تطبيقات ووكلاء أذكى.",
+      "en": "Tools and practices for building AI applications and agents."
+    },
+    "count": 15
+  },
+  {
+    "id": "creative",
+    "label": {
+      "ar": "التصميم والصور والفيديو والصوت",
+      "en": "Creative & design"
+    },
+    "summary": {
+      "ar": "استكشف تقاطع الذكاء الاصطناعي والإبداع.",
+      "en": "Explore the intersection of AI and creativity."
+    },
+    "count": 13
+  }
+]

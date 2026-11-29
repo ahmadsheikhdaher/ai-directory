@@ -1,0 +1,388 @@
+{
+  "file": "X_AI_Directory_AR.pdf",
+  "sha256": "bfe8ea5d3a42d55aa9c945e597399cb7665cf51de3794b5a140204f0b4a225f8",
+  "pages": 14,
+  "extraction": "Handles and URLs extracted from PDF text and link annotations. Arabic raster descriptions visually transcribed. English translated from the Arabic source.",
+  "accounts": [
+    {
+      "handle": "OpenAI",
+      "page": 3,
+      "url": "https://x.com/OpenAI"
+    },
+    {
+      "handle": "AnthropicAI",
+      "page": 3,
+      "url": "https://x.com/AnthropicAI"
+    },
+    {
+      "handle": "GoogleDeepMind",
+      "page": 3,
+      "url": "https://x.com/GoogleDeepMind"
+    },
+    {
+      "handle": "GoogleAI",
+      "page": 3,
+      "url": "https://x.com/GoogleAI"
+    },
+    {
+      "handle": "xai",
+      "page": 3,
+      "url": "https://x.com/xai"
+    },
+    {
+      "handle": "AIatMeta",
+      "page": 3,
+      "url": "https://x.com/AIatMeta"
+    },
+    {
+      "handle": "MistralAI",
+      "page": 3,
+      "url": "https://x.com/MistralAI"
+    },
+    {
+      "handle": "deepseek_ai",
+      "page": 3,
+      "url": "https://x.com/deepseek_ai"
+    },
+    {
+      "handle": "Alibaba_Qwen",
+      "page": 4,
+      "url": "https://x.com/Alibaba_Qwen"
+    },
+    {
+      "handle": "huggingface",
+      "page": 4,
+      "url": "https://x.com/huggingface"
+    },
+    {
+      "handle": "perplexity_ai",
+      "page": 4,
+      "url": "https://x.com/perplexity_ai"
+    },
+    {
+      "handle": "MicrosoftAI",
+      "page": 4,
+      "url": "https://x.com/MicrosoftAI"
+    },
+    {
+      "handle": "NVIDIAAI",
+      "page": 4,
+      "url": "https://x.com/NVIDIAAI"
+    },
+    {
+      "handle": "ollama",
+      "page": 4,
+      "url": "https://x.com/ollama"
+    },
+    {
+      "handle": "cohere",
+      "page": 4,
+      "url": "https://x.com/cohere"
+    },
+    {
+      "handle": "sama",
+      "page": 5,
+      "url": "https://x.com/sama"
+    },
+    {
+      "handle": "gdb",
+      "page": 5,
+      "url": "https://x.com/gdb"
+    },
+    {
+      "handle": "DarioAmodei",
+      "page": 5,
+      "url": "https://x.com/DarioAmodei"
+    },
+    {
+      "handle": "demishassabis",
+      "page": 5,
+      "url": "https://x.com/demishassabis"
+    },
+    {
+      "handle": "elonmusk",
+      "page": 5,
+      "url": "https://x.com/elonmusk"
+    },
+    {
+      "handle": "sundarpichai",
+      "page": 6,
+      "url": "https://x.com/sundarpichai"
+    },
+    {
+      "handle": "satyanadella",
+      "page": 6,
+      "url": "https://x.com/satyanadella"
+    },
+    {
+      "handle": "arthurmensch",
+      "page": 6,
+      "url": "https://x.com/arthurmensch"
+    },
+    {
+      "handle": "AravSrinivas",
+      "page": 6,
+      "url": "https://x.com/AravSrinivas"
+    },
+    {
+      "handle": "AndrewYNg",
+      "page": 6,
+      "url": "https://x.com/AndrewYNg"
+    },
+    {
+      "handle": "testingcatalog",
+      "page": 7,
+      "url": "https://x.com/testingcatalog"
+    },
+    {
+      "handle": "legit_api",
+      "page": 7,
+      "url": "https://x.com/legit_api"
+    },
+    {
+      "handle": "AIatBreakfast",
+      "page": 7,
+      "url": "https://x.com/AIatBreakfast"
+    },
+    {
+      "handle": "rowancheung",
+      "page": 7,
+      "url": "https://x.com/rowancheung"
+    },
+    {
+      "handle": "matthew_berman",
+      "page": 7,
+      "url": "https://x.com/matthew_berman"
+    },
+    {
+      "handle": "mreflow",
+      "page": 7,
+      "url": "https://x.com/mreflow"
+    },
+    {
+      "handle": "koltregaskes",
+      "page": 8,
+      "url": "https://x.com/koltregaskes"
+    },
+    {
+      "handle": "bentossell",
+      "page": 8,
+      "url": "https://x.com/bentossell"
+    },
+    {
+      "handle": "TheRundownAI",
+      "page": 8,
+      "url": "https://x.com/TheRundownAI"
+    },
+    {
+      "handle": "TheVerge",
+      "page": 8,
+      "url": "https://x.com/TheVerge"
+    },
+    {
+      "handle": "TechCrunch",
+      "page": 8,
+      "url": "https://x.com/TechCrunch"
+    },
+    {
+      "handle": "karpathy",
+      "page": 9,
+      "url": "https://x.com/karpathy"
+    },
+    {
+      "handle": "emollick",
+      "page": 9,
+      "url": "https://x.com/emollick"
+    },
+    {
+      "handle": "simonw",
+      "page": 9,
+      "url": "https://x.com/simonw"
+    },
+    {
+      "handle": "ylecun",
+      "page": 9,
+      "url": "https://x.com/ylecun"
+    },
+    {
+      "handle": "GaryMarcus",
+      "page": 9,
+      "url": "https://x.com/GaryMarcus"
+    },
+    {
+      "handle": "fchollet",
+      "page": 9,
+      "url": "https://x.com/fchollet"
+    },
+    {
+      "handle": "rasbt",
+      "page": 10,
+      "url": "https://x.com/rasbt"
+    },
+    {
+      "handle": "_akhaliq",
+      "page": 10,
+      "url": "https://x.com/_akhaliq"
+    },
+    {
+      "handle": "jackclarkSF",
+      "page": 10,
+      "url": "https://x.com/jackclarkSF"
+    },
+    {
+      "handle": "natolambert",
+      "page": 10,
+      "url": "https://x.com/natolambert"
+    },
+    {
+      "handle": "swyx",
+      "page": 10,
+      "url": "https://x.com/swyx"
+    },
+    {
+      "handle": "chipro",
+      "page": 10,
+      "url": "https://x.com/chipro"
+    },
+    {
+      "handle": "OpenAIDevs",
+      "page": 11,
+      "url": "https://x.com/OpenAIDevs"
+    },
+    {
+      "handle": "cursor_ai",
+      "page": 11,
+      "url": "https://x.com/cursor_ai"
+    },
+    {
+      "handle": "bcherny",
+      "page": 11,
+      "url": "https://x.com/bcherny"
+    },
+    {
+      "handle": "alexalbert__",
+      "page": 11,
+      "url": "https://x.com/alexalbert__"
+    },
+    {
+      "handle": "OfficialLoganK",
+      "page": 11,
+      "url": "https://x.com/OfficialLoganK"
+    },
+    {
+      "handle": "LangChainAI",
+      "page": 11,
+      "url": "https://x.com/LangChainAI"
+    },
+    {
+      "handle": "hwchase17",
+      "page": 11,
+      "url": "https://x.com/hwchase17"
+    },
+    {
+      "handle": "jerryjliu0",
+      "page": 11,
+      "url": "https://x.com/jerryjliu0"
+    },
+    {
+      "handle": "addyosmani",
+      "page": 12,
+      "url": "https://x.com/addyosmani"
+    },
+    {
+      "handle": "mattpocockuk",
+      "page": 12,
+      "url": "https://x.com/mattpocockuk"
+    },
+    {
+      "handle": "_philschmid",
+      "page": 12,
+      "url": "https://x.com/_philschmid"
+    },
+    {
+      "handle": "mervenoyann",
+      "page": 12,
+      "url": "https://x.com/mervenoyann"
+    },
+    {
+      "handle": "n8n_io",
+      "page": 12,
+      "url": "https://x.com/n8n_io"
+    },
+    {
+      "handle": "vercel",
+      "page": 12,
+      "url": "https://x.com/vercel"
+    },
+    {
+      "handle": "Replit",
+      "page": 12,
+      "url": "https://x.com/Replit"
+    },
+    {
+      "handle": "figma",
+      "page": 13,
+      "url": "https://x.com/figma"
+    },
+    {
+      "handle": "Adobe",
+      "page": 13,
+      "url": "https://x.com/Adobe"
+    },
+    {
+      "handle": "midjourney",
+      "page": 13,
+      "url": "https://x.com/midjourney"
+    },
+    {
+      "handle": "runwayml",
+      "page": 13,
+      "url": "https://x.com/runwayml"
+    },
+    {
+      "handle": "Kling_ai",
+      "page": 13,
+      "url": "https://x.com/Kling_ai"
+    },
+    {
+      "handle": "LumaLabsAI",
+      "page": 13,
+      "url": "https://x.com/LumaLabsAI"
+    },
+    {
+      "handle": "ideogram_ai",
+      "page": 13,
+      "url": "https://x.com/ideogram_ai"
+    },
+    {
+      "handle": "bfl_ml",
+      "page": 14,
+      "url": "https://x.com/bfl_ml"
+    },
+    {
+      "handle": "StabilityAI",
+      "page": 14,
+      "url": "https://x.com/StabilityAI"
+    },
+    {
+      "handle": "fofrAI",
+      "page": 14,
+      "url": "https://x.com/fofrAI"
+    },
+    {
+      "handle": "ElevenLabs",
+      "page": 14,
+      "url": "https://x.com/ElevenLabs"
+    },
+    {
+      "handle": "suno",
+      "page": 14,
+      "url": "https://x.com/suno"
+    },
+    {
+      "handle": "canva",
+      "page": 14,
+      "url": "https://x.com/canva"
+    }
+  ]
+}
